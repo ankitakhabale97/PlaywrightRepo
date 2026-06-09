@@ -1,0 +1,6 @@
+let amount=2;
+
+//amount >50 ? 'Ankita' : 'xxxxx';
+amount >50 ? console.log('Ankita') : console.log('XXXX');
+//et flag = amount >50 ? 'Ankita' : 'xxxxx';
+//console.log(amount);
